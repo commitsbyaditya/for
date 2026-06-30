@@ -1,0 +1,25 @@
+{
+  "PROP-1001": {
+    "currentOwner": "Rajesh Kumar",
+    "transferHistory": [
+      { "owner": "Suresh Kumar", "until": "2019-06-14" },
+      { "owner": "Rajesh Kumar", "from": "2019-06-14" }
+    ],
+    "disputed": false
+  },
+  "PROP-2002": {
+    "currentOwner": "Anita Desai",
+    "transferHistory": [
+      { "owner": "Anita Desai", "from": "2021-11-02" }
+    ],
+    "disputed": true,
+    "disputeNote": "Ownership under litigation; sale deed flagged by sub-registrar."
+  },
+  "PROP-3003": {
+    "currentOwner": "Mohammed Irfan",
+    "transferHistory": [
+      { "owner": "Mohammed Irfan", "from": "2018-03-21" }
+    ],
+    "disputed": false
+  }
+}

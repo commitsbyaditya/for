@@ -1,0 +1,26 @@
+{
+  "PROP-1001": {
+    "registeredOwner": "Rajesh Kumar",
+    "propertyType": "residential building",
+    "areaSqFt": 1850,
+    "circleRateValue": 9200000,
+    "encumbrance": "none",
+    "lastSaleDate": "2019-06-14"
+  },
+  "PROP-2002": {
+    "registeredOwner": "Anita Desai",
+    "propertyType": "agricultural land",
+    "areaSqFt": 4000,
+    "circleRateValue": 2100000,
+    "encumbrance": "mortgage active (State Bank)",
+    "lastSaleDate": "2021-11-02"
+  },
+  "PROP-3003": {
+    "registeredOwner": "Mohammed Irfan",
+    "propertyType": "residential plot",
+    "areaSqFt": 1200,
+    "circleRateValue": 4800000,
+    "encumbrance": "none",
+    "lastSaleDate": "2018-03-21"
+  }
+}

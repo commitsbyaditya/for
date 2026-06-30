@@ -1,0 +1,23 @@
+{
+  "PROP-1001": {
+    "landUse": "residential_building",
+    "structureDetected": true,
+    "footprintSqFt": 1790,
+    "lastImageryDate": "2025-03-30",
+    "coordinates": "12.9716N, 77.5946E"
+  },
+  "PROP-2002": {
+    "landUse": "vacant_land",
+    "structureDetected": false,
+    "footprintSqFt": 0,
+    "lastImageryDate": "2025-04-12",
+    "coordinates": "13.0827N, 80.2707E"
+  },
+  "PROP-3003": {
+    "landUse": "residential_plot",
+    "structureDetected": false,
+    "footprintSqFt": 0,
+    "lastImageryDate": "2025-02-18",
+    "coordinates": "17.3850N, 78.4867E"
+  }
+}

@@ -1,0 +1,25 @@
+date,description,amount,type
+2025-01-03,Salary credit,84210,credit
+2025-01-07,UPI grocery,-1247,debit
+2025-01-09,Electricity bill,-2380,debit
+2025-01-12,Client invoice,19450,credit
+2025-01-15,Fuel,-1860,debit
+2025-01-18,Restaurant,-940,debit
+2025-01-21,Freelance payment,27310,credit
+2025-01-24,Pharmacy,-612,debit
+2025-01-27,Mobile recharge,-399,debit
+2025-02-02,Salary credit,84210,credit
+2025-02-06,Insurance premium,-4120,debit
+2025-02-10,Consulting fee,33780,credit
+2025-02-13,Groceries,-2143,debit
+2025-02-17,Rent received,15000,credit
+2025-02-20,Travel booking,-7640,debit
+2025-02-23,Online course,-1299,debit
+2025-02-26,Dividend,2870,credit
+2025-03-03,Salary credit,84210,credit
+2025-03-08,Car service,-6450,debit
+2025-03-11,Invoice settlement,41260,credit
+2025-03-15,Utilities,-3210,debit
+2025-03-19,Medical,-1875,debit
+2025-03-22,Side gig,12640,credit
+2025-03-26,Subscriptions,-749,debit

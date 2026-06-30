@@ -1,0 +1,15 @@
+date,description,amount,type
+2025-01-05,Salary credit,28500,credit
+2025-01-09,UPI grocery,-1840,debit
+2025-01-14,Electricity bill,-2110,debit
+2025-01-20,Freelance,12400,credit
+2025-01-26,Fuel,-1560,debit
+2025-02-05,Salary credit,28500,credit
+2025-02-11,Rent received,9000,credit
+2025-02-16,Insurance,-3200,debit
+2025-02-22,Groceries,-2380,debit
+2025-03-05,Salary credit,28500,credit
+2025-03-12,Consulting,15600,credit
+2025-03-18,Utilities,-2740,debit
+2025-03-24,Medical,-1290,debit
+2025-03-29,Subscriptions,-899,debit
